@@ -4,3 +4,39 @@
 {"level":"info","message":"::1 - - [01/Jan/2027:07:11:32 +0000] \"GET /apple-touch-icon-precomposed.png HTTP/1.1\" 404 171 \"-\" \"com.apple.WebKit.Networking/21625.2.8.18.4 Network/5812.160.9 macOS/26.6.2\"","service":"acquisitions-api"}
 {"level":"info","message":"::1 - - [01/Jan/2027:07:11:32 +0000] \"GET /apple-touch-icon.png HTTP/1.1\" 404 159 \"-\" \"com.apple.WebKit.Networking/21625.2.8.18.4 Network/5812.160.9 macOS/26.6.2\"","service":"acquisitions-api"}
 {"level":"info","message":"::1 - - [01/Jan/2027:07:11:32 +0000] \"GET /favicon.ico HTTP/1.1\" 404 150 \"-\" \"com.apple.WebKit.Networking/21625.2.8.18.4 Network/5812.160.9 macOS/26.6.2\"","service":"acquisitions-api"}
+{"level":"info","message":"Hello from Acquisitions!","service":"acquisitions-api"}
+{"level":"info","message":"::1 - - [01/Jan/2027:07:31:00 +0000] \"GET / HTTP/1.1\" 200 24 \"-\" \"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.2 Safari/605.1.15\"","service":"acquisitions-api"}
+{"level":"info","message":"::1 - - [01/Jan/2027:07:31:03 +0000] \"GET /api HTTP/1.1\" 200 41 \"-\" \"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.2 Safari/605.1.15\"","service":"acquisitions-api"}
+{"level":"info","message":"Hello from Acquisitions!","service":"acquisitions-api"}
+{"level":"info","message":"::1 - - [01/Jan/2027:07:31:07 +0000] \"GET / HTTP/1.1\" 304 - \"-\" \"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.2 Safari/605.1.15\"","service":"acquisitions-api"}
+{"level":"info","message":"::1 - - [01/Jan/2027:07:31:09 +0000] \"GET /health HTTP/1.1\" 200 76 \"-\" \"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.2 Safari/605.1.15\"","service":"acquisitions-api"}
+{"level":"info","message":"Hello from Acquisitions!","service":"acquisitions-api"}
+{"level":"info","message":"::1 - - [01/Jan/2027:07:31:17 +0000] \"GET / HTTP/1.1\" 304 - \"-\" \"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.2 Safari/605.1.15\"","service":"acquisitions-api"}
+{"level":"info","message":"::1 - - [01/Jan/2027:07:31:17 +0000] \"GET /api HTTP/1.1\" 304 - \"-\" \"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.2 Safari/605.1.15\"","service":"acquisitions-api"}
+{"level":"info","message":"::1 - - [01/Jan/2027:07:31:21 +0000] \"GET /api/auth HTTP/1.1\" 404 147 \"-\" \"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.2 Safari/605.1.15\"","service":"acquisitions-api"}
+{"level":"info","message":"Hello from Acquisitions!","service":"acquisitions-api"}
+{"level":"info","message":"::1 - - [01/Jan/2027:07:33:13 +0000] \"GET / HTTP/1.1\" 200 24 \"-\" \"PostmanRuntime/2.11.2\"","service":"acquisitions-api"}
+{"level":"info","message":"::1 - - [01/Jan/2027:07:33:50 +0000] \"GET /api/auth/sign-in HTTP/1.1\" 404 155 \"-\" \"PostmanRuntime/2.11.2\"","service":"acquisitions-api"}
+{"level":"info","message":"::1 - - [01/Jan/2027:07:34:10 +0000] \"GET /api HTTP/1.1\" 200 41 \"-\" \"PostmanRuntime/2.11.2\"","service":"acquisitions-api"}
+{"level":"info","message":"::1 - - [01/Jan/2027:07:34:38 +0000] \"POST /api/auth/sign-in HTTP/1.1\" 200 31 \"-\" \"PostmanRuntime/2.11.2\"","service":"acquisitions-api"}
+{"level":"info","message":"::1 - - [01/Jan/2027:08:32:05 +0000] \"POST /api/auth/sign-up HTTP/1.1\" 200 31 \"-\" \"PostmanRuntime/2.11.2\"","service":"acquisitions-api"}
+{"level":"info","message":"::1 - - [01/Jan/2027:08:36:49 +0000] \"POST /api/auth/sign-up?email=contact@mastery.com&name=Thomas%20Tank HTTP/1.1\" 400 92 \"-\" \"PostmanRuntime/2.11.2\"","service":"acquisitions-api"}
+{"level":"info","message":"::1 - - [01/Jan/2027:08:37:30 +0000] \"POST /api/auth/sign-up HTTP/1.1\" 400 92 \"-\" \"PostmanRuntime/2.11.2\"","service":"acquisitions-api"}
+{"level":"info","message":"::1 - - [01/Jan/2027:08:37:50 +0000] \"POST /api/auth/sign-up HTTP/1.1\" 400 92 \"-\" \"PostmanRuntime/2.11.2\"","service":"acquisitions-api"}
+{"level":"info","message":"User registered succesfully: contact@mastery.com","service":"acquisitions-api"}
+{"level":"info","message":"::1 - - [01/Jan/2027:08:39:51 +0000] \"POST /api/auth/sign-up HTTP/1.1\" 201 110 \"-\" \"PostmanRuntime/2.11.2\"","service":"acquisitions-api"}
+{"level":"error","message":"Error creating the user: TypeError: db.select(...).from(...).where(...).eq is not a function","service":"acquisitions-api"}
+{"level":"error","message":"Signup error Cannot read properties of undefined (reading 'id')","service":"acquisitions-api","stack":"TypeError: Cannot read properties of undefined (reading 'id')\n    at signup (file:///Users/iljakoskin/Desktop/-/ci-cd-basics/devops-pipelines/acquisitions/src/controllers/auth.controller.js:25:44)\n    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)"}
+{"level":"info","message":"::1 - - [01/Jan/2027:09:16:11 +0000] \"POST /api/auth/sign-up HTTP/1.1\" 500 440 \"-\" \"PostmanRuntime/2.11.2\"","service":"acquisitions-api"}
+{"level":"error","message":"Error creating the user: TypeError: db.select(...).from(...).where(...).eq is not a function","service":"acquisitions-api"}
+{"level":"error","message":"Signup error Cannot read properties of undefined (reading 'id')","service":"acquisitions-api","stack":"TypeError: Cannot read properties of undefined (reading 'id')\n    at signup (file:///Users/iljakoskin/Desktop/-/ci-cd-basics/devops-pipelines/acquisitions/src/controllers/auth.controller.js:25:44)\n    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)"}
+{"level":"info","message":"::1 - - [01/Jan/2027:09:20:56 +0000] \"POST /api/auth/sign-up HTTP/1.1\" 500 440 \"-\" \"PostmanRuntime/2.11.2\"","service":"acquisitions-api"}
+{"level":"error","message":"Error creating the user: ReferenceError: eq is not defined","service":"acquisitions-api"}
+{"level":"error","message":"Signup error Cannot read properties of undefined (reading 'id')","service":"acquisitions-api","stack":"TypeError: Cannot read properties of undefined (reading 'id')\n    at signup (file:///Users/iljakoskin/Desktop/-/ci-cd-basics/devops-pipelines/acquisitions/src/controllers/auth.controller.js:25:44)\n    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)"}
+{"level":"info","message":"::1 - - [01/Jan/2027:09:21:52 +0000] \"POST /api/auth/sign-up HTTP/1.1\" 500 440 \"-\" \"PostmanRuntime/2.11.2\"","service":"acquisitions-api"}
+{"level":"info","message":"User admin@mastery.com created succesfully","service":"acquisitions-api"}
+{"level":"info","message":"User registered succesfully: admin@mastery.com","service":"acquisitions-api"}
+{"level":"info","message":"::1 - - [01/Jan/2027:09:24:40 +0000] \"POST /api/auth/sign-up HTTP/1.1\" 201 103 \"-\" \"PostmanRuntime/2.11.2\"","service":"acquisitions-api"}
+{"level":"info","message":"User thomas@mastery.com created succesfully","service":"acquisitions-api"}
+{"level":"info","message":"User registered succesfully: thomas@mastery.com","service":"acquisitions-api"}
+{"level":"info","message":"::1 - - [01/Jan/2027:09:26:55 +0000] \"POST /api/auth/sign-up HTTP/1.1\" 201 104 \"-\" \"PostmanRuntime/2.11.2\"","service":"acquisitions-api"}
